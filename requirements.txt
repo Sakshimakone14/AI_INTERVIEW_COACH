@@ -1,0 +1,5 @@
+streamlit
+agno
+google-genai
+openai
+python-dotenv
